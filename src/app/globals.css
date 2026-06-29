@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+:root {
+  --color-body-bg: #f8f8f8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f4f5f8;
+  --color-surface-panel: #f7f9ff;
+  --color-surface-control: #e1e7f1;
+  --color-row-header: #f3f2f7;
+  --color-primary: #3762ee;
+  --color-primary-600: #2f61f0;
+  --color-primary-soft: #e8efff;
+  --color-primary-pale: #dce6ff;
+  --color-primary-legacy: #7367f0;
+  --color-success: #28c76f;
+  --color-success-soft: #dff7ec;
+  --color-warning: #ff9f43;
+  --color-danger: #ea5455;
+  --color-text-strong: #00002b;
+  --color-text-heading: #3f3d56;
+  --color-text-title: #444050;
+  --color-text-body: #6e6b7b;
+  --color-text-secondary: #5e5873;
+  --color-text-muted: #b9b9c3;
+  --color-text-sidebar-muted: #727273;
+  --color-border-soft: #ebe9f1;
+  --color-border-input: #d8d6de;
+  --color-border-light: #e9edf5;
+  --color-icon: #52687e;
+  --color-white: #ffffff;
+
+  --gradient-primary: linear-gradient(239.27deg, #8ba6ff -27.06%, #3762ee 83.4%);
+  --gradient-brand: linear-gradient(229.93deg, #03d6fa 0%, #3762ee 82.93%);
+  --gradient-muted-overlay: rgba(0, 0, 0, 0.38);
+
+  --font-family-base: Montserrat, Arial, Helvetica, sans-serif;
+  --font-size-xxs: 11px;
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-md: 15px;
+  --font-size-base: 16px;
+  --font-size-lg: 17.1334px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-xs: 18px;
+  --line-height-sm: 21px;
+  --line-height-md: 24px;
+  --line-height-lg: 29px;
+  --line-height-button: 17px;
+
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 8px;
+  --space-4: 10px;
+  --space-5: 12px;
+  --space-6: 15px;
+  --space-7: 18px;
+  --space-8: 20px;
+  --space-9: 24px;
+  --space-10: 25px;
+  --space-11: 30px;
+  --space-12: 34px;
+  --space-13: 40px;
+
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 5px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 10px;
+  --radius-2xl: 12px;
+  --radius-pill: 64px;
+  --radius-round: 100px;
+
+  --shadow-topbar: 0px 4px 24px rgba(0, 0, 0, 0.12);
+  --shadow-page: 0px 4px 24px rgba(0, 0, 0, 0.04);
+  --shadow-popover: 0px 12px 28px rgba(58, 58, 74, 0.18);
+
+  --sidebar-width: 260px;
+  --topbar-height: 62px;
+  --button-height: 38px;
+  --input-height: 38px;
+  --content-gutter: 28px;
+  --workflow-card-width: 1074px;
+  --workflow-left-rail: 31px;
+  --workflow-row-left: 24px;
+}
+
+@theme inline {
+  --color-background: var(--color-body-bg);
+  --color-foreground: var(--color-text-body);
+  --font-sans: var(--font-family-base);
+}
+
+* { box-sizing: border-box; }
+html, body { min-height: 100%; }
+body {
+  margin: 0;
+  background: var(--color-body-bg);
+  color: var(--color-text-body);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-sm);
+}
+button, input, select, textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+
+.workflow-panel {
+  width: var(--workflow-card-width);
+  max-width: calc(100vw - var(--sidebar-width) - (var(--content-gutter) * 2) - 18px);
+}
+
+.workflow-card-border {
+  border: 1px solid var(--color-border-soft);
+}
+
+.settings-screen > div:nth-of-type(2) > div:first-child {
+  gap: 8px;
+  color: #5e5873;
+  font-family: Inter, var(--font-family-base);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.settings-screen > div:nth-of-type(2) > div:first-child > span:last-child {
+  display: grid;
+  width: 14px;
+  height: 14px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #6d6b77;
+  border-radius: 999px;
+  color: #6d6b77;
+  font-size: 0;
+  line-height: 1;
+}
+
+.settings-screen > div:nth-of-type(2) > div:first-child > span:last-child::before {
+  content: "i";
+  font-size: 10px;
+}
+
+.settings-screen > div:nth-of-type(2) > div:nth-child(2) {
+  color: #5e5873;
+  font-family: Inter, var(--font-family-base);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 21px;
+}
+
+.settings-screen > div:nth-of-type(2) > div:nth-child(3) > span:first-child {
+  color: #5e5873;
+  font-family: Inter, var(--font-family-base);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 17px;
+}
+
+.intricare-scrollbar::-webkit-scrollbar { width: 6px; height: 6px; }
+.intricare-scrollbar::-webkit-scrollbar-thumb { background: #d8d6de; border-radius: 99px; }
+.intricare-scrollbar::-webkit-scrollbar-track { background: transparent; }
+
+
+@media (max-width: 900px) {
+  :root {
+    --sidebar-width: 0px;
+    --content-gutter: 16px;
+  }
+
+  body {
+    overflow-x: auto;
+  }
+}
