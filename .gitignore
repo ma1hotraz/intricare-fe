@@ -69,3 +69,5 @@ claude.md
 # Next.js build cache (ensure ignored case insensitively)
 /.next
 .next
+
+public/assets/avatar.jpg
